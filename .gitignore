@@ -1,0 +1,5 @@
+target/
+*.dylib
+*.so
+.worktrees/
+dependency-reduced-pom.xml
